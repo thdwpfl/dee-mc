@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-02",
+  "full_maf_evaluation_passed": true,
+  "native_and_maf_metrics_equal_to_20261028_reference": true,
+  "unit_tests_passed": 24,
+  "source_manifest_files_verified": 15,
+  "official_data_download_verified": true,
+  "weights_restored_from_local_original_and_hash_verified": true,
+  "model_retrained": false
+}
